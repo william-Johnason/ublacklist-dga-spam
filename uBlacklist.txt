@@ -693,3 +693,4 @@ Update Interval: 1
 *://*.yiyouyclnivw.video/*
 *://*.eodpebnovcue.xyz/*
 *://*.dihrpsdctqke.video/*
+*://*.yiyouyclnivw.video/*
